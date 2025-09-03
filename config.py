@@ -1,0 +1,6 @@
+# Configuration and constants
+DEFAULT_STOCKS = ['AAPL', 'GOOGL', 'MSFT', 'TSLA', 'AMZN']
+AVAILABLE_STOCKS = ['AAPL', 'GOOGL', 'MSFT', 'TSLA', 'AMZN', 'IBM', 'SPY', 'NVDA', 'META']
+BENCHMARKS = ['SPY', '^GSPC']
+RISK_FREE_RATE = 0.02
+TRADING_DAYS = 252
